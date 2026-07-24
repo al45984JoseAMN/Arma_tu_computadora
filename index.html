@@ -6,31 +6,95 @@
     <title>Arma tu computadora</title>
 </head>
 <body>
-    <form>
-    <div class="Gabinetes">
-        <label>Seleciona el Gabinete</label>
-        <select>
-            <option value="minitorre">Minitorre - $700</option>
-            <option value="torre">Torre - $1200</option>
-            <option value="desktop">Desktop - $550</option>
-            <option value="gamer">Gamer - $2500</option>
-        </select>
-    </div>
+    <header>
+        <h1>Computer Center</h1>
+        <h2>Diseña y configura tu propia computadora</h2>
+    </header>
 
-    <div class="procesadores">
-        <label>Seleciona el Procesador</label>
-        <select>
-            <option value="celeron">Celeron - $900</option>
-            <option value="i3">Intel i3 - $1500</option>
-            <option value="i5">Intel i5 - $3500</option>
-            <option value="i7">Intel i7 - $5000</option>
-        </select>
-    </div>
+    <main>
+        <form>
+        <div class="Gabinete">
+            <label>Seleciona el Gabinete</label>
+            <select>
+                <option value="minitorre">Minitorre - $700</option>
+                <option value="torre">Torre - $1200</option>
+                <option value="desktop">Desktop - $550</option>
+                <option value="gamer">Gamer - $2500</option>
+            </select>
+        </div>
 
-    <div class="unidades-almacenamiento">
-        <label>Seleciona el Disco Duro</label>
+        <div class="procesadore">
+            <label>Seleciona el Procesador</label>
+            <select>
+                <option value="celeron">Celeron - $900</option>
+                <option value="i3">Intel i3 - $1500</option>
+                <option value="i5">Intel i5 - $3500</option>
+                <option value="i7">Intel i7 - $5000</option>
+            </select>
+        </div>
+
+        <div class="unidad-almacenamiento">
+            <label>Seleciona el Disco Duro</label>
+            <select>
+                <option value="500gb">500 GB - $500</option>
+                <option value="750gb">750 GB - $800</option>
+                <option value="1tb">1 TB - $1000</option>
+                <option value="250gb-ssd">250 GB SSD - $900</option>
+                <option value="500gb-ssd">500 GB SSD - $1300</option>
+            </select>
+        </div>
+
+        <div class="memorias-ram">
+            <label>Seleciona la memoria RAM</label>
+            <select>
+                <option value="4gb">4 GB - $600</option>
+                <option value="8gb">8 GB - $1050</option>
+                <option value="16gb">16 GB - $1950</option>
+                <option value="32gb">32 GB - $2700</option>
+            </select>
+        </div>
         
-    </div>
-    </form>
+        <div class="monitor">
+            <label>Monitor</label>
+            <select>
+                <option value="17">17 Pulgadas</option>
+                <option value="19">19 Pulgadas</option>
+                <option value="21">21 Pulgadas</option>
+                <option value="24">24 Pulgadas</option>
+                <option value="27">27 Pulgadas</option>
+                <option value="32">32 Pulgadas</option>
+            </select>
+        </div>
+
+        <div class="accesorios-checkbox">
+            <label><input type="checkbox" name="accesorio" value="mouse">Mouse</label>
+            <label><input type="checkbox" name="accesorio" value="teclado">Teclado</label>
+            <label><input type="checkbox" name="accesorio" value="bocinas">Bocinas</label>
+            <label><input type="checkbox" name="accesorio" value="webcam">Webcam</label>
+            <label><input type="checkbox" name="accesorio" value="ups">UPS</label>
+            <label><input type="checkbox" name="accesorio" value="alfombrilla">Alfombrilla</label>
+            <label><input type="checkbox" name="accesorio" value="control-xbox">Control Xbox</label>
+            <label><input type="checkbox" name="accesorio" value="led-rgb">Led RGB</label>
+            <label><input type="checkbox" name="accesorio" value="silla-gamer">Silla Gamer</label>
+            <label><input type="checkbox" name="accesorio" value="adaptador-wifi">Adaptador Wifi</label>
+            <label><input type="checkbox" name="accesorio" value="hub-usb">HUB Usb</label>
+            <label><input type="checkbox" name="accesorio" value="audifonos">Audifonos</label>
+            <label><input type="checkbox" name="accesorio" value="monitor-adicional">Monitor adicional</label>
+            <label><input type="checkbox" name="accesorio" value="soporte">Soporte</label>
+            <label><input type="checkbox" name="accesorio" value="ventilador">Ventilador</label>
+            <label><input type="checkbox" name="accesorio" value="Microfono">Microfono</label>
+            <label><input type="checkbox" name="accesorio" value="lector-sd">Lector SD</label>
+            <label><input type="checkbox" name="accesorio" value="cable-hdmi">Cable HDMI</label>
+            <label><input type="checkbox" name="accesorio" value="base-refrigerante">Base Refrigerante</label>
+            <label><input type="checkbox" name="accesorio" value="cable-dp">Cable Display Port</label>
+        </div>
+
+        <input type="submit" value="Calcular Total">
+        </form>
+    </main>
+
+    <footer>
+        <p>Pagina Elaborada por: Jose Alexis Mata niño - Proyecto Formulario - 2026</p>
+    </footer>
 </body>
 </html>
