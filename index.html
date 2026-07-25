@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arma tu computadora</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -23,7 +24,7 @@
             </select>
         </div>
 
-        <div class="procesadore">
+        <div class="procesador">
             <label>Seleciona el Procesador</label>
             <select>
                 <option value="celeron">Celeron - $900</option>
@@ -67,6 +68,7 @@
         </div>
 
         <div class="accesorios-checkbox">
+        <h3>Accesorios</h3>
             <label><input type="checkbox" name="accesorio" value="mouse">Mouse</label>
             <label><input type="checkbox" name="accesorio" value="teclado">Teclado</label>
             <label><input type="checkbox" name="accesorio" value="bocinas">Bocinas</label>
@@ -91,10 +93,40 @@
 
         <input type="submit" value="Calcular Total">
         </form>
+
+         <section class="equipos-armados">
+            <h3>Computadoras Ya Ensambladas</h3>
+            <div class="grid-equipos">
+                <div class="card-equipo">
+                    <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&w=500&q=80" alt="PC Gamer Pro">
+                    <h4>PC Gamer Pro</h4>
+                    <p>Intel i7, 16GB RAM, 500GB SSD, RTX 3060</p>
+                    <span class="precio">$18,500</span>
+                    <button type="button">Seleccionar este equipo</button>
+                </div>
+                <div class="card-equipo">
+                    <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=500&q=80" alt="PC Oficina Standard">
+                    <h4>PC Oficina Standard</h4>
+                    <p>Intel i3, 8GB RAM, 1TB HDD, Gráficos Integrados</p>
+                    <span class="precio">$6,200</span>
+                    <button type="button">Seleccionar este equipo</button>
+                </div>
+                <div class="card-equipo">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=500&q=80" alt="PC Estación de Trabajo">
+                    <h4>Estación de Trabajo Creator</h4>
+                    <p>Intel i7, 32GB RAM, 500GB SSD + 1TB, Gráficos Avanzados</p>
+                    <span class="precio">$24,000</span>
+                    <button type="button">Seleccionar este equipo</button>
+                </div>
+            </div>
+    </section>
+
     </main>
 
     <footer>
         <p>Pagina Elaborada por: Jose Alexis Mata niño - Proyecto Formulario - 2026</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
